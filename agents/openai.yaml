@@ -1,0 +1,7 @@
+interface:
+  display_name: "Voxel Forge Mechanical Design"
+  short_description: "Create editable FDM parts with measured fits"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#167A73"
+  default_prompt: "Use $voxel-forge-mechanical-design to design a parametric part from these dimensions and check its print orientation."
